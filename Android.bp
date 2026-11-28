@@ -8140,6 +8140,7 @@ cc_prebuilt_library_shared {
                 "libbinder",
                 "libui",
                 "libgui_vendor",
+                "libgui_buffer_shim_vendor",
                 "libcamera_metadata",
                 "libstagefright_foundation",
                 "android.hidl.token@1.0-utils",
