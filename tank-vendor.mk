@@ -107,6 +107,12 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/tank/proprietary/vendor/etc/st54uicc_conf_ds.txt:$(TARGET_COPY_OUT_VENDOR)/etc/st54uicc_conf_ds.txt \
     vendor/motorola/tank/proprietary/vendor/etc/st54uicc_conf_ss.txt:$(TARGET_COPY_OUT_VENDOR)/etc/st54uicc_conf_ss.txt \
     vendor/motorola/tank/proprietary/vendor/etc/tetras/portrait_repair_composite.model:$(TARGET_COPY_OUT_VENDOR)/etc/tetras/portrait_repair_composite.model \
+    vendor/motorola/tank/proprietary/vendor/etc/thermal-engine-tank-camera.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-tank-camera.conf \
+    vendor/motorola/tank/proprietary/vendor/etc/thermal-engine-tank-fastc.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-tank-fastc.conf \
+    vendor/motorola/tank/proprietary/vendor/etc/thermal-engine-tank-game-perf.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-tank-game-perf.conf \
+    vendor/motorola/tank/proprietary/vendor/etc/thermal-engine-tank-gb.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-tank-gb.conf \
+    vendor/motorola/tank/proprietary/vendor/etc/thermal-engine-tank-perf.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-tank-perf.conf \
+    vendor/motorola/tank/proprietary/vendor/etc/thermal-engine-tank.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-tank.conf \
     vendor/motorola/tank/proprietary/vendor/etc/thermal-engine.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine.conf \
     vendor/motorola/tank/proprietary/vendor/etc/wifi/qca6750/WCNSS_mot_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/qca6750/WCNSS_mot_cfg.ini \
     vendor/motorola/tank/proprietary/vendor/etc/wifi/qca6750/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/qca6750/WCNSS_qcom_cfg.ini \
